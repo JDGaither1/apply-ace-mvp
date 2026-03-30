@@ -8,18 +8,6 @@ export default function DashboardPage() {
   const [loading, setLoading] = useState(false);
   const [results, setResults] = useState<null | { resume: string; coverLetter: string; matchScore: number; suggestions: string[]; }>(null);
   const [error, setError] = useState("");
-  const [activeTab, setActiveTab] = useState<"resume" | "cover">(
-cat > ~/Downloads/apply-ace-mvp/app/dashboard/page.tsx << 'ENDOFFILE'
-"use client";
-import { useState } from "react";
-import Link from "next/link";
-
-export default function DashboardPage() {
-  const [resumeText, setResumeText] = useState("");
-  const [jobText, setJobText] = useState("");
-  const [loading, setLoading] = useState(false);
-  const [results, setResults] = useState<null | { resume: string; coverLetter: string; matchScore: number; suggestions: string[]; }>(null);
-  const [error, setError] = useState("");
   const [activeTab, setActiveTab] = useState<"resume" | "cover">("resume");
   const [copied, setCopied] = useState<string | null>(null);
 
